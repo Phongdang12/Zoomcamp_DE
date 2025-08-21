@@ -1,0 +1,20 @@
+# Python
+*.pyc
+
+# VS Code
+.vscode/
+
+# Docker/Env
+.env
+
+# Airflow logs, cache, config cá nhân
+logs/
+dags/__pycache__/
+config/airflow.cfg
+
+# File chứa key nhạy cảm
+keys/scret_key.json
+
+# File tạm
+*.bak
+*.tmp
